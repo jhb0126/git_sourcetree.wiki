@@ -14,6 +14,6 @@ GitHub를이용한협업연습저장소의위키!
 * 용어2
 * 용어2-1
 #문서링크
-[Test1] (https://github.com/id/git_sourcetree/wiki/Test1)
-[테스트링크] (https://github.com/id/git_test)
-[미생성된문서] (https://github.com/id/git_sourcetree/wiki/미생성된문서)
+[Test 1] (https://github.com/jhb0126/git_sourcetree/wiki/Test 1)
+[테스트링크] (https://github.com/jhb0126/git_test)
+[미생성된문서] (https://github.com/jhb0126/git_sourcetree/wiki/미생성된문서)
